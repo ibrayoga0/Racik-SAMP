@@ -1,11 +1,11 @@
 {
     "schemaVersion":  1,
-    "catalogVersion":  "1.0.0",
-    "updatedAtUtc":  "2026-12-09T05:09:20Z",
+    "catalogVersion":  "1.1.0",
+    "updatedAtUtc":  "2026-12-09T13:58:36Z",
     "repo":  "ibrayoga0/Racik-SAMP",
     "releaseTag":  "pack-v1.0.0",
     "changelog":  [
-                      "Rilis perdana katalog Racik-SAMP All-in-One (CLEO, ModLoader, SAMP Addon, SAMP Client, SAMPFUNCS, MoonLoader, ASI Loader)."
+                      "Penambahan 2 Fixes baru: High Polling Rate Fix dan Text Cache Fix (otomatis terpasang ke folder /scripts)."
                   ],
     "categories":  [
                        "Core",
@@ -595,6 +595,56 @@
                                               "sha256":  "4ee97c1388f2f9d7005b62690d86f869dcca94ad5d8dd90250945ad4aea5fc86",
                                               "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/RacikSampUpdate-1.0.0.zip",
                                               "localRelativePath":  "samp-pack/RacikSampUpdate/RacikSampUpdate-1.0.0.zip",
+                                              "isDefault":  true
+                                          }
+                                      ]
+                     },
+                     {
+                         "id":  "fix-high-polling-rate",
+                         "name":  "High Polling Rate Fix",
+                         "category":  "Fixes",
+                         "description":  "Mengatasi stutter, lag, dan pergerakan mouse tidak stabil di GTA:SA \u0026 SA-MP saat menggunakan mouse gaming ber-polling rate tinggi (1000Hz+).",
+                         "installOrder":  100,
+                         "defaultSelected":  false,
+                         "targetSubdir":  "scripts",
+                         "requires":  [
+                                          "asi-loader"
+                                      ],
+                         "setsSampRegistry":  false,
+                         "versions":  [
+                                          {
+                                              "version":  "1.0.0",
+                                              "label":  "v1.0.0",
+                                              "fileName":  "HighPollingRateFix.zip",
+                                              "sizeBytes":  73724,
+                                              "sha256":  "317925ecc59407f6aae5c5f9f4e57bbe23d8e33da53af177c720516d55d2d650",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/HighPollingRateFix.zip",
+                                              "localRelativePath":  "samp-pack/Fixes/HighPollingRateFix.zip",
+                                              "isDefault":  true
+                                          }
+                                      ]
+                     },
+                     {
+                         "id":  "fix-text-cache",
+                         "name":  "Text Cache Fix",
+                         "category":  "Fixes",
+                         "description":  "Mengoptimalkan cache teks \u0026 font in-game untuk mengurangi drop FPS dan stutter saat banyak textdraw atau chat tampil di SA-MP.",
+                         "installOrder":  101,
+                         "defaultSelected":  false,
+                         "targetSubdir":  "scripts",
+                         "requires":  [
+                                          "asi-loader"
+                                      ],
+                         "setsSampRegistry":  false,
+                         "versions":  [
+                                          {
+                                              "version":  "1.0.0",
+                                              "label":  "v1.0.0",
+                                              "fileName":  "TextCacheFix.zip",
+                                              "sizeBytes":  55935,
+                                              "sha256":  "b570e8c73fe73a27c33347d90de3d4bdfdd92f17c2ff351d7d26bb2a0d20a550",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/TextCacheFix.zip",
+                                              "localRelativePath":  "samp-pack/Fixes/TextCacheFix.zip",
                                               "isDefault":  true
                                           }
                                       ]
