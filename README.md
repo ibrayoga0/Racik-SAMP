@@ -62,7 +62,7 @@ Semua arsip juga tersedia untuk unduh manual melalui halaman **[Mod Pack Release
 | **SAMPFUNCS** | SAMPFUNCS | `5.4.1`, `5.7.1` *(R1 / R3 / R5 / 0.3.DL)* | Root GTA:SA |
 | **MoonLoader** | MoonLoader | `v0.24`, `v0.26`, `v0.27p3` | Root GTA:SA |
 | **ASI Loader** | Silent's ASI Loader | `v1.3` | Root GTA:SA |
-| **Mod ASI** | RacikSAMP Update Notifier | `v1.0.0` *(All SA-MP Version)* | `/scripts` |
+| **Mod ASI** | RacikSAMP Update Notifier | `v1.0.1` *(All SA-MP Version)* | `/scripts` |
 | **Fixes** | High Polling Rate Fix, Text Cache Fix | `v1.0.0` | `/scripts` |
 
 > [!NOTE]

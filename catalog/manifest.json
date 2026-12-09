@@ -1,11 +1,11 @@
 {
     "schemaVersion":  1,
-    "catalogVersion":  "1.1.0",
-    "updatedAtUtc":  "2026-12-09T13:58:36Z",
+    "catalogVersion":  "1.1.1",
+    "updatedAtUtc":  "2026-12-09T14:09:50Z",
     "repo":  "ibrayoga0/Racik-SAMP",
     "releaseTag":  "pack-v1.0.0",
     "changelog":  [
-                      "Penambahan 2 Fixes baru: High Polling Rate Fix dan Text Cache Fix (otomatis terpasang ke folder /scripts)."
+                      "Pembaruan RacikSAMP Update Notifier v1.0.1 (format chat baru \u0027RACIK-SAMP:\u0027 dengan warna hijau Grove Street \u0026 deteksi update instan)."
                   ],
     "categories":  [
                        "Core",
@@ -588,13 +588,13 @@
                          "setsSampRegistry":  false,
                          "versions":  [
                                           {
-                                              "version":  "1.0.0",
-                                              "label":  "v1.0.0",
-                                              "fileName":  "RacikSampUpdate-1.0.0.zip",
-                                              "sizeBytes":  111477,
-                                              "sha256":  "4ee97c1388f2f9d7005b62690d86f869dcca94ad5d8dd90250945ad4aea5fc86",
-                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/RacikSampUpdate-1.0.0.zip",
-                                              "localRelativePath":  "samp-pack/RacikSampUpdate/RacikSampUpdate-1.0.0.zip",
+                                              "version":  "1.0.1",
+                                              "label":  "v1.0.1",
+                                              "fileName":  "RacikSampUpdate-1.0.1.zip",
+                                              "sizeBytes":  111791,
+                                              "sha256":  "9c7287bb881dd275670782256549bd22aad0989469bb4026c33f0aa563b90aeb",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/RacikSampUpdate-1.0.1.zip",
+                                              "localRelativePath":  "samp-pack/RacikSampUpdate/RacikSampUpdate-1.0.1.zip",
                                               "isDefault":  true
                                           }
                                       ]
