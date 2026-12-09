@@ -1,0 +1,603 @@
+{
+    "schemaVersion":  1,
+    "catalogVersion":  "1.0.0",
+    "updatedAtUtc":  "2026-12-09T05:09:20Z",
+    "repo":  "ibrayoga0/Racik-SAMP",
+    "releaseTag":  "pack-v1.0.0",
+    "changelog":  [
+                      "Rilis perdana katalog Racik-SAMP All-in-One (CLEO, ModLoader, SAMP Addon, SAMP Client, SAMPFUNCS, MoonLoader, ASI Loader)."
+                  ],
+    "categories":  [
+                       "Core",
+                       "CLEO",
+                       "ModLoader",
+                       "SAMP Addon",
+                       "SAMP Client",
+                       "SAMPFUNCS",
+                       "MoonLoader",
+                       "ASI Loader",
+                       "Mod ASI",
+                       "Script CS",
+                       "Plugin SF",
+                       "Script Lua",
+                       "Fixes"
+                   ],
+    "packages":  [
+                     {
+                         "id":  "gta-sa-10-exe",
+                         "name":  "GTA SA 1.0 US EXE",
+                         "category":  "Core",
+                         "description":  "Executable gta_sa.exe versi 1.0 US yang wajib untuk kompatibilitas CLEO, ASI, ModLoader, dan SAMPFUNCS.",
+                         "installOrder":  10,
+                         "defaultSelected":  true,
+                         "targetSubdir":  "",
+                         "requires":  [
+
+                                      ],
+                         "setsSampRegistry":  false,
+                         "versions":  [
+                                          {
+                                              "version":  "1.0-US",
+                                              "label":  "1.0 US (HOODLUM/Compact)",
+                                              "fileName":  "GTA.SA.EXE.1.0.zip",
+                                              "sizeBytes":  5585904,
+                                              "sha256":  "754fb6a8767810fa8f8837c480dbadfefe87fbce9c1e41dea07141cd007ba42a",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/GTA.SA.EXE.1.0.zip",
+                                              "localRelativePath":  "samp-pack/Client_SAMP/GTA.SA.EXE.1.0.zip",
+                                              "isDefault":  true
+                                          }
+                                      ]
+                     },
+                     {
+                         "id":  "cleo",
+                         "name":  "CLEO Library",
+                         "category":  "CLEO",
+                         "description":  "Library scripting CLEO untuk menjalankan script .cs di GTA:SA. (v4.4.4 direkomendasikan untuk kompatibilitas SAMPFUNCS).",
+                         "installOrder":  20,
+                         "defaultSelected":  true,
+                         "targetSubdir":  "",
+                         "requires":  [
+                                          "asi-loader"
+                                      ],
+                         "setsSampRegistry":  false,
+                         "versions":  [
+                                          {
+                                              "version":  "v5.5.1",
+                                              "label":  "CLEO v5.5.1",
+                                              "fileName":  "SA.CLEO-v5.5.1.zip",
+                                              "sizeBytes":  1728628,
+                                              "sha256":  "3ccf9eba2d5af5c70fe79b4f338988e394fbd370630ba16b6402b33716c150f4",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO-v5.5.1.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO-v5.5.1.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v5.4.0",
+                                              "label":  "CLEO v5.4.0",
+                                              "fileName":  "SA.CLEO-v5.4.0.zip",
+                                              "sizeBytes":  1619088,
+                                              "sha256":  "09f79c48f7cd7d27f811896a1bf8f135b80ebd60bc6b4577ae24a889d81505d7",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO-v5.4.0.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO-v5.4.0.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v5.3.0",
+                                              "label":  "CLEO v5.3.0",
+                                              "fileName":  "SA.CLEO-v5.3.0.zip",
+                                              "sizeBytes":  1613633,
+                                              "sha256":  "2e243befed2e5ca4d37226cc6df858db5dcb21fd2b211704ec41c257402ddde5",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO-v5.3.0.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO-v5.3.0.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v5.2.0",
+                                              "label":  "CLEO v5.2.0",
+                                              "fileName":  "SA.CLEO-v5.2.0.zip",
+                                              "sizeBytes":  1604285,
+                                              "sha256":  "6faa55f6e916ed4f96bf9e006c05d216dd792877fee5eb0f11549ae418a2e53b",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO-v5.2.0.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO-v5.2.0.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v5.1.0",
+                                              "label":  "CLEO v5.1.0",
+                                              "fileName":  "SA.CLEO-v5.1.0.zip",
+                                              "sizeBytes":  1501133,
+                                              "sha256":  "5aab813d1edc6298cf4c407feffe5b964d8dbc869a7727e4a8e94e212285b94e",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO-v5.1.0.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO-v5.1.0.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v5.0.3",
+                                              "label":  "CLEO v5.0.3",
+                                              "fileName":  "SA.CLEO_v5.0.3.zip",
+                                              "sizeBytes":  1342536,
+                                              "sha256":  "336a3afc603e09839ed43800feaff05f19db4ea336f98c0d94d2c6bb567a662d",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO_v5.0.3.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO_v5.0.3.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v5.0.2",
+                                              "label":  "CLEO v5.0.2",
+                                              "fileName":  "SA.CLEO_v5.0.2.zip",
+                                              "sizeBytes":  1342329,
+                                              "sha256":  "719a331a33f7c3e71f3e848cac932a5ea7a2e46e4198416200b41bfc5769264c",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO_v5.0.2.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO_v5.0.2.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v5.0.1",
+                                              "label":  "CLEO v5.0.1",
+                                              "fileName":  "SA.CLEO_v5.0.1.zip",
+                                              "sizeBytes":  1317954,
+                                              "sha256":  "308f283ed503c199e8ba27507f5b7286459aaa098da864d2d9fa646692fa8694",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO_v5.0.1.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO_v5.0.1.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v5.0.0",
+                                              "label":  "CLEO v5.0.0",
+                                              "fileName":  "SA.CLEO_v5.0.0.zip",
+                                              "sizeBytes":  1312931,
+                                              "sha256":  "07c758d8d5f6eef7a3d670508305f005b6b9a3a1e2c0bcdd9ff11e5c8a6d5dd0",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO_v5.0.0.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO_v5.0.0.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v4.4.4",
+                                              "label":  "CLEO v4.4.4",
+                                              "fileName":  "SA.CLEO_v4.4.4.zip",
+                                              "sizeBytes":  550990,
+                                              "sha256":  "aca8a1ca9dfc85d6f886b5963388059b2580501219f1f6b891114560552a8560",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO_v4.4.4.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO_v4.4.4.zip",
+                                              "isDefault":  true
+                                          },
+                                          {
+                                              "version":  "v4.4.3",
+                                              "label":  "CLEO v4.4.3",
+                                              "fileName":  "SA.CLEO_v4.4.3.zip",
+                                              "sizeBytes":  520591,
+                                              "sha256":  "ce7b935f29a95b7abc917348108a3dddcf321ab5468ed106cd3636b1746488fe",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO_v4.4.3.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO_v4.4.3.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v4.4.2",
+                                              "label":  "CLEO v4.4.2",
+                                              "fileName":  "SA.CLEO_v4.4.2.zip",
+                                              "sizeBytes":  520473,
+                                              "sha256":  "4c2a3d8ffd3b91929b586f73fb306f70387b389573f268695de06d5d08ae9ce8",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO_v4.4.2.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO_v4.4.2.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v4.4.1",
+                                              "label":  "CLEO v4.4.1",
+                                              "fileName":  "SA.CLEO_v4.4.1.zip",
+                                              "sizeBytes":  520366,
+                                              "sha256":  "d700b917f50a96369cec9fe24dfd2ef34fbb47febc6f0c9bff06ad7bec89283f",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO_v4.4.1.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO_v4.4.1.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v4.4.0",
+                                              "label":  "CLEO v4.4.0",
+                                              "fileName":  "SA.CLEO_v4.4.0.zip",
+                                              "sizeBytes":  523025,
+                                              "sha256":  "e60f126a17834b5cb46a93c2836955c5b5b379af7f22b7dcd4986a92051f0044",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SA.CLEO_v4.4.0.zip",
+                                              "localRelativePath":  "samp-pack/CLEO/SA.CLEO_v4.4.0.zip",
+                                              "isDefault":  false
+                                          }
+                                      ]
+                     },
+                     {
+                         "id":  "modloader",
+                         "name":  "ModLoader",
+                         "category":  "ModLoader",
+                         "description":  "Memuat mod tekstur, skin, kendaraan, dan audio secara aman tanpa memodifikasi gta3.img.",
+                         "installOrder":  30,
+                         "defaultSelected":  true,
+                         "targetSubdir":  "",
+                         "requires":  [
+                                          "asi-loader"
+                                      ],
+                         "setsSampRegistry":  false,
+                         "versions":  [
+                                          {
+                                              "version":  "v0.3.10",
+                                              "label":  "ModLoader v0.3.10",
+                                              "fileName":  "modloader_v0.3.10.zip",
+                                              "sizeBytes":  2691555,
+                                              "sha256":  "3bb0e3d656a55d8c0a7ce98876033e2b9b672e8b7b5596f8044ccaa8f38dc403",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/modloader_v0.3.10.zip",
+                                              "localRelativePath":  "samp-pack/ModLoader/modloader_v0.3.10.zip",
+                                              "isDefault":  true
+                                          },
+                                          {
+                                              "version":  "v0.3.9",
+                                              "label":  "ModLoader v0.3.9",
+                                              "fileName":  "modloader_v0.3.9.zip",
+                                              "sizeBytes":  2694153,
+                                              "sha256":  "c88be0f8b00d7b770e909d3ad2ac4f2576a37608e4290953baeb76e93007fa20",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/modloader_v0.3.9.zip",
+                                              "localRelativePath":  "samp-pack/ModLoader/modloader_v0.3.9.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v0.3.7",
+                                              "label":  "ModLoader v0.3.7",
+                                              "fileName":  "modloader_v0.3.7.zip",
+                                              "sizeBytes":  2577358,
+                                              "sha256":  "b3d0184b1822c9b0289f326d8958c5697d83726fac844c85aff01372e1a520e2",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/modloader_v0.3.7.zip",
+                                              "localRelativePath":  "samp-pack/ModLoader/modloader_v0.3.7.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v0.3.5",
+                                              "label":  "ModLoader v0.3.5",
+                                              "fileName":  "modloader_v0.3.5.zip",
+                                              "sizeBytes":  2481798,
+                                              "sha256":  "06d22bac8f711522140c72c5cf17bbdfdc6a3fea62228e38a8bf4b5e4037629c",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/modloader_v0.3.5.zip",
+                                              "localRelativePath":  "samp-pack/ModLoader/modloader_v0.3.5.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v0.3.4",
+                                              "label":  "ModLoader v0.3.4",
+                                              "fileName":  "modloader_v0.3.4.zip",
+                                              "sizeBytes":  2471882,
+                                              "sha256":  "ceeea46173ebeae5e42f19b21b3e15f48be32d9eec20ecc11800672e9cbe6f75",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/modloader_v0.3.4.zip",
+                                              "localRelativePath":  "samp-pack/ModLoader/modloader_v0.3.4.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v0.2.5",
+                                              "label":  "ModLoader v0.2.5",
+                                              "fileName":  "modloader_v0.2.5.zip",
+                                              "sizeBytes":  2047210,
+                                              "sha256":  "3f3482338398f5375b06509fc023ef53e9ca42766637085590d09f5d6fe67672",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/modloader_v0.2.5.zip",
+                                              "localRelativePath":  "samp-pack/ModLoader/modloader_v0.2.5.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v0.2.4",
+                                              "label":  "ModLoader v0.2.4",
+                                              "fileName":  "modloader_v0.2.4.zip",
+                                              "sizeBytes":  2054006,
+                                              "sha256":  "d613e20545506edca01f3ce5d636f524a84f2e420d1d3e0efc8a4435f78df2eb",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/modloader_v0.2.4.zip",
+                                              "localRelativePath":  "samp-pack/ModLoader/modloader_v0.2.4.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v0.2.3",
+                                              "label":  "ModLoader v0.2.3",
+                                              "fileName":  "modloader_v0.2.3.zip",
+                                              "sizeBytes":  1906284,
+                                              "sha256":  "f2979017a182bb99854bccd45faf047cd079ea9b45af28ab89b19adfa2f2983a",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/modloader_v0.2.3.zip",
+                                              "localRelativePath":  "samp-pack/ModLoader/modloader_v0.2.3.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v0.2.2",
+                                              "label":  "ModLoader v0.2.2",
+                                              "fileName":  "modloader_v0.2.2.zip",
+                                              "sizeBytes":  1496933,
+                                              "sha256":  "98daa693845a7acd159669d7d089329f46aa447360479629b0af41aae80fbecb",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/modloader_v0.2.2.zip",
+                                              "localRelativePath":  "samp-pack/ModLoader/modloader_v0.2.2.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v0.2.1",
+                                              "label":  "ModLoader v0.2.1",
+                                              "fileName":  "modloader_v0.2.1.zip",
+                                              "sizeBytes":  1355386,
+                                              "sha256":  "3f6b5bacd4927fc29953de80028bc6268b97696f12d9b5abe716a7c8aa70669e",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/modloader_v0.2.1.zip",
+                                              "localRelativePath":  "samp-pack/ModLoader/modloader_v0.2.1.zip",
+                                              "isDefault":  false
+                                          }
+                                      ]
+                     },
+                     {
+                         "id":  "samp-addon",
+                         "name":  "SAMP Addon",
+                         "category":  "SAMP Addon",
+                         "description":  "Opsional: Peningkatan stabilitas, FPS, perbaikan bug GTA:SA \u0026 SA-MP. Diekstrak sebelum SAMP Client agar tidak mengubah versi client.",
+                         "installOrder":  40,
+                         "defaultSelected":  false,
+                         "targetSubdir":  "",
+                         "requires":  [
+
+                                      ],
+                         "setsSampRegistry":  false,
+                         "versions":  [
+                                          {
+                                              "version":  "2.8",
+                                              "label":  "SAMP Addon 2.8",
+                                              "fileName":  "SAMP_Addon_2.8.zip",
+                                              "sizeBytes":  99715065,
+                                              "sha256":  "0c6f8156d621fac022344b34dd324638598beb316f217ce09363b3f83733b508",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SAMP_Addon_2.8.zip",
+                                              "localRelativePath":  "samp-pack/SAMP-Addon/SAMP_Addon_2.8.zip",
+                                              "isDefault":  true
+                                          },
+                                          {
+                                              "version":  "2.7",
+                                              "label":  "SAMP Addon 2.7",
+                                              "fileName":  "SAMP_Addon_2.7.zip",
+                                              "sizeBytes":  20342015,
+                                              "sha256":  "c7711a0f3775a0fa6276858b691d126200eb1e9d55f38e1ec264e3265e1dd0ea",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SAMP_Addon_2.7.zip",
+                                              "localRelativePath":  "samp-pack/SAMP-Addon/SAMP_Addon_2.7.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "2.6",
+                                              "label":  "SAMP Addon 2.6",
+                                              "fileName":  "SAMP_Addon_2.6.zip",
+                                              "sizeBytes":  15656155,
+                                              "sha256":  "12f3f77cc4fe97557418221f4b9c09a57bba7847b706ee6a68642c7aae10c159",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SAMP_Addon_2.6.zip",
+                                              "localRelativePath":  "samp-pack/SAMP-Addon/SAMP_Addon_2.6.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "2.5",
+                                              "label":  "SAMP Addon 2.5",
+                                              "fileName":  "SAMP_Addon_2.5.zip",
+                                              "sizeBytes":  15094743,
+                                              "sha256":  "4394291b906db4ef601398ee305ac1b045c49aed03a8c36df2643c881cd05dd2",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SAMP_Addon_2.5.zip",
+                                              "localRelativePath":  "samp-pack/SAMP-Addon/SAMP_Addon_2.5.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "2.4",
+                                              "label":  "SAMP Addon 2.4",
+                                              "fileName":  "SAMP_Addon_2.4.zip",
+                                              "sizeBytes":  12635562,
+                                              "sha256":  "955157a6a926f78bcf7ecf06374d0c6d42e5146a4c02aaf6bf29e64632b57063",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SAMP_Addon_2.4.zip",
+                                              "localRelativePath":  "samp-pack/SAMP-Addon/SAMP_Addon_2.4.zip",
+                                              "isDefault":  false
+                                          }
+                                      ]
+                     },
+                     {
+                         "id":  "samp-client",
+                         "name":  "SA-MP Client",
+                         "category":  "SAMP Client",
+                         "description":  "Client multiplayer GTA San Andreas Multiplayer. Otomatis mengatur registry gta_sa_exe.",
+                         "installOrder":  50,
+                         "defaultSelected":  true,
+                         "targetSubdir":  "",
+                         "requires":  [
+
+                                      ],
+                         "setsSampRegistry":  true,
+                         "versions":  [
+                                          {
+                                              "version":  "0.3.7-R1",
+                                              "label":  "SA-MP 0.3.7-R1",
+                                              "fileName":  "sa-mp-0.3.7-R1.zip",
+                                              "sizeBytes":  22154018,
+                                              "sha256":  "7ced9bd984a0cbc96684da8b6339fa00709220f25001339062af270861b91c80",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/sa-mp-0.3.7-R1.zip",
+                                              "localRelativePath":  "samp-pack/Client_SAMP/sa-mp-0.3.7-R1.zip",
+                                              "isDefault":  true
+                                          },
+                                          {
+                                              "version":  "0.3.7-R2",
+                                              "label":  "SA-MP 0.3.7-R2",
+                                              "fileName":  "sa-mp-0.3.7-R2.zip",
+                                              "sizeBytes":  22174925,
+                                              "sha256":  "8f6755bfdaaad6c4bdc878336fe0c19bace279a0ba7c7b9ce152854b08c535a1",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/sa-mp-0.3.7-R2.zip",
+                                              "localRelativePath":  "samp-pack/Client_SAMP/sa-mp-0.3.7-R2.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "0.3.7-R3",
+                                              "label":  "SA-MP 0.3.7-R3",
+                                              "fileName":  "sa-mp-0.3.7-R3.zip",
+                                              "sizeBytes":  22154018,
+                                              "sha256":  "bdc7667c5c070f025756acfefb087a46d8101fb4ee5fe1fd629a8823f93fb90b",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/sa-mp-0.3.7-R3.zip",
+                                              "localRelativePath":  "samp-pack/Client_SAMP/sa-mp-0.3.7-R3.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "0.3.7-R4",
+                                              "label":  "SA-MP 0.3.7-R4",
+                                              "fileName":  "sa-mp-0.3.7-R4.zip",
+                                              "sizeBytes":  21375658,
+                                              "sha256":  "a133bceff44d735980cb822b9ff28bee70260e7bfbebe2f6736fdadf5d7eb51b",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/sa-mp-0.3.7-R4.zip",
+                                              "localRelativePath":  "samp-pack/Client_SAMP/sa-mp-0.3.7-R4.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "0.3.7-R5",
+                                              "label":  "SA-MP 0.3.7-R5",
+                                              "fileName":  "sa-mp-0.3.7-R5.zip",
+                                              "sizeBytes":  21375614,
+                                              "sha256":  "971f38bce2252af6718539927289b3adf5f63c84f6ed0338f4eda8e69c9a04cb",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/sa-mp-0.3.7-R5.zip",
+                                              "localRelativePath":  "samp-pack/Client_SAMP/sa-mp-0.3.7-R5.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "0.3.DL",
+                                              "label":  "SA-MP 0.3.DL",
+                                              "fileName":  "sa-mp-0.3.DL.zip",
+                                              "sizeBytes":  21516336,
+                                              "sha256":  "8f87bbbf22d8d18110d990af61762d843046fba431a9d23bbb835daf3af117e0",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/sa-mp-0.3.DL.zip",
+                                              "localRelativePath":  "samp-pack/Client_SAMP/sa-mp-0.3.DL.zip",
+                                              "isDefault":  false
+                                          }
+                                      ]
+                     },
+                     {
+                         "id":  "sampfuncs",
+                         "name":  "SAMPFUNCS",
+                         "category":  "SAMPFUNCS",
+                         "description":  "Ekstensi scripting CLEO/SF untuk SA-MP. Otomatis memilih folder versi sesuai SA-MP Client (R1/R3/R5/DL).",
+                         "installOrder":  60,
+                         "defaultSelected":  true,
+                         "targetSubdir":  "",
+                         "requires":  [
+                                          "cleo",
+                                          "asi-loader",
+                                          "samp-client"
+                                      ],
+                         "setsSampRegistry":  false,
+                         "versions":  [
+                                          {
+                                              "version":  "5.7.1",
+                                              "label":  "SAMPFUNCS 5.7.1",
+                                              "fileName":  "SAMPFUNCS-5.7.1.zip",
+                                              "sizeBytes":  2369571,
+                                              "sha256":  "2b5560b922b5772f1486be43753b7bd4fae98f5c6f0d943896bf229b9ccc5c01",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SAMPFUNCS-5.7.1.zip",
+                                              "localRelativePath":  "samp-pack/Sampfuncs/SAMPFUNCS-5.7.1.zip",
+                                              "isDefault":  true,
+                                              "subfolderMap":  {
+                                                                   "0.3.7-R3":  "SA-MP 0.3.7-R3",
+                                                                   "0.3.DL":  "SA-MP 0.3.DL",
+                                                                   "0.3.7-R5":  "SA-MP 0.3.7-R5",
+                                                                   "0.3.7-R1":  "SA-MP 0.3.7-R1"
+                                                               }
+                                          },
+                                          {
+                                              "version":  "5.4.1",
+                                              "label":  "SAMPFUNCS 5.4.1",
+                                              "fileName":  "SAMPFUNCS-5.4.1.zip",
+                                              "sizeBytes":  616896,
+                                              "sha256":  "4867945200ceeeff314c3412eef60876acd3ac2799fa70c70f5f2cbfece75caa",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/SAMPFUNCS-5.4.1.zip",
+                                              "localRelativePath":  "samp-pack/Sampfuncs/SAMPFUNCS-5.4.1.zip",
+                                              "isDefault":  false,
+                                              "subfolderMap":  {
+                                                                   "0.3.7-R1":  "SA-MP 0.3.7-R1"
+                                                               }
+                                          }
+                                      ]
+                     },
+                     {
+                         "id":  "moonloader",
+                         "name":  "MoonLoader",
+                         "category":  "MoonLoader",
+                         "description":  "Engine scripting Lua (.lua) untuk GTA:SA \u0026 SA-MP.",
+                         "installOrder":  70,
+                         "defaultSelected":  true,
+                         "targetSubdir":  "",
+                         "requires":  [
+                                          "asi-loader"
+                                      ],
+                         "setsSampRegistry":  false,
+                         "versions":  [
+                                          {
+                                              "version":  "v027p3",
+                                              "label":  "MoonLoader v027p3",
+                                              "fileName":  "Moonloaderv027p3.zip",
+                                              "sizeBytes":  3565725,
+                                              "sha256":  "ac8459cbfdb76a08039e9958bb9400100fb47becca0c01ffec9f745d85d40d64",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/Moonloaderv027p3.zip",
+                                              "localRelativePath":  "samp-pack/Moonloader/Moonloaderv027p3.zip",
+                                              "isDefault":  false
+                                          },
+                                          {
+                                              "version":  "v026",
+                                              "label":  "MoonLoader v026",
+                                              "fileName":  "Moonloaderv026.zip",
+                                              "sizeBytes":  2255461,
+                                              "sha256":  "503179896ab6bb217c252ee5770eff33d68d7a57a51f921633da947011d6a0be",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/Moonloaderv026.zip",
+                                              "localRelativePath":  "samp-pack/Moonloader/Moonloaderv026.zip",
+                                              "isDefault":  true
+                                          },
+                                          {
+                                              "version":  "v024",
+                                              "label":  "MoonLoader v024",
+                                              "fileName":  "Moonloaderv024.zip",
+                                              "sizeBytes":  1371464,
+                                              "sha256":  "a62c1aa4b7d32077effc88561b906e6f796e04bb3f9296899217270137d5ff16",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/Moonloaderv024.zip",
+                                              "localRelativePath":  "samp-pack/Moonloader/Moonloaderv024.zip",
+                                              "isDefault":  false
+                                          }
+                                      ]
+                     },
+                     {
+                         "id":  "asi-loader",
+                         "name":  "Silent\u0027s ASI Loader",
+                         "category":  "ASI Loader",
+                         "description":  "Memuat plugin .asi dari root GTA:SA dan folder scripts/. Diekstrak di akhir komponen core agar vorbisFile.dll tetap versi terbaru.",
+                         "installOrder":  80,
+                         "defaultSelected":  true,
+                         "targetSubdir":  "",
+                         "requires":  [
+
+                                      ],
+                         "setsSampRegistry":  false,
+                         "versions":  [
+                                          {
+                                              "version":  "1.3",
+                                              "label":  "Silent\u0027s ASI Loader 1.3",
+                                              "fileName":  "silents_asi_loader_13.zip",
+                                              "sizeBytes":  60774,
+                                              "sha256":  "12114d9e3cf604ace85093d2537b30567b02ca5f19022ffe322c4c2687e590a7",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/silents_asi_loader_13.zip",
+                                              "localRelativePath":  "samp-pack/ASI_Loader/silents_asi_loader_13.zip",
+                                              "isDefault":  true
+                                          }
+                                      ]
+                     },
+                     {
+                         "id":  "raciksamp-update",
+                         "name":  "RacikSAMP Update Notifier",
+                         "category":  "Mod ASI",
+                         "description":  "Plugin ASI ringan (support semua versi SA-MP) yang mengecek pembaruan Racik-SAMP secara otomatis di chat in-game.",
+                         "installOrder":  90,
+                         "defaultSelected":  true,
+                         "targetSubdir":  "scripts",
+                         "requires":  [
+                                          "asi-loader"
+                                      ],
+                         "setsSampRegistry":  false,
+                         "versions":  [
+                                          {
+                                              "version":  "1.0.0",
+                                              "label":  "v1.0.0",
+                                              "fileName":  "RacikSampUpdate-1.0.0.zip",
+                                              "sizeBytes":  111477,
+                                              "sha256":  "4ee97c1388f2f9d7005b62690d86f869dcca94ad5d8dd90250945ad4aea5fc86",
+                                              "downloadUrl":  "https://github.com/ibrayoga0/Racik-SAMP/releases/download/pack-v1.0.0/RacikSampUpdate-1.0.0.zip",
+                                              "localRelativePath":  "samp-pack/RacikSampUpdate/RacikSampUpdate-1.0.0.zip",
+                                              "isDefault":  true
+                                          }
+                                      ]
+                     }
+                 ]
+}
