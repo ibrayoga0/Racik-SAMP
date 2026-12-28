@@ -8,11 +8,15 @@
 
 ## Cara pakai
 
-1. Jalankan `Racik-SAMP.exe` dan pilih folder GTA San Andreas yang berisi `gta_sa.exe`.
-2. Di **Packages**, pilih komponen dan versi yang kamu butuhkan, lalu klik **Pasang**.
-3. Buka **Installed** untuk memasang ulang atau menghapus komponen.
+1. Tutup game, jalankan `Racik-SAMP.exe`, lalu periksa folder GTA San Andreas yang terdeteksi.
+2. Di **Packages**, pilih versi SA-MP sesuai server dan komponen yang kamu butuhkan. Klik **Pasang komponen**.
+3. Buka **Installed** untuk memperbaiki atau menghapus komponen.
 
-Untuk memperbarui aplikasi, tutup Racik-SAMP lalu ganti file EXE dengan versi terbaru. **Cek katalog** memperbarui daftar paket.
+## Update ke v2.0
+
+Tutup Racik-SAMP dan ganti `Racik-SAMP.exe` di folder `RacikSAMP` dengan unduhan terbaru. Biarkan data instalasi dan backup tetap di tempatnya. Paket yang sudah terpasang tidak perlu diunduh ulang.
+
+Gunakan **Cek katalog** untuk memperbarui daftar paket. Jika berganti versi SA-MP, periksa target SAMPFUNCS sebelum memasang.
 
 ## Lisensi
 
